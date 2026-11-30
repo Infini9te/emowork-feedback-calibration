@@ -1,0 +1,9 @@
+private_local/
+data/
+CSV/
+META/
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+*.zip
